@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To Do App | Itzel Atena Juarez Ugalde - 5F</title>
+<link rel="icon" href="img/tareas.png" type="img/tareas.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header_main"><h1>To do App</h1></header>
+<main class="main_main">
+<div class="container">
+
+<form id="form" class="form_main">
+<input type="text" id="input" class="form_input" placeholder="Input task..." autocomplete="off">
+<button type="submit" class="form_button"><span>Agregar tarea</span></button>
+</form>
+
+<div class="tasks-list" id="tasks-list"></div>
+</div>
+</main>
+
+<template id="template">
+<div class="task_main yellow">
+<p class="task_text">Tarea #1</p>
+<div class="task_icons-group">
+<button type="button" class="task_action-btn task_undo-icon d-none" data-id="" aria-label="Deshacer tarea">Undo</button>
+<button type="button" class="task_action-btn task_check-icon d-block" data-id="" aria-label="Completar tarea">Check</button>
+<button type="button" class="task_action-btn task_trash-icon" data-id="" aria-label="Eliminar tarea">Delete</button>
+</div>
+</div>
+</template>
+
+<footer class="footer_main">
+<p>Crafted with <span aria-label="amor">♥️</span></p>
+<small>Itzel Juarez | 5F</small>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
